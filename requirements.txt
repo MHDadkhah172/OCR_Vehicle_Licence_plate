@@ -1,0 +1,10 @@
+ultralytics
+onnxruntime
+huggingface-hub
+opencv-python
+numpy
+Pillow
+arabic-reshaper
+python-bidi
+pandas
+matplotlib

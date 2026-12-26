@@ -1,0 +1,17 @@
+﻿file,orig_size,raw_ocr,raw_valid,enhanced_ocr,enhanced_valid,status
+23008501_v11_p1.jpg,22x9,۹۴۴۹۴,INVALID,ق۹۴,INVALID,SAME
+23008501_v13_p1.jpg,21x10,۸۴,INVALID,۸ق۲,INVALID,SAME
+23008501_v13_p2.jpg,33x10,۹۴۴۲۷۳,INVALID,۹۴ق۴۷۲,INVALID,SAME
+23008501_v15_p1.jpg,30x8,۹۹۴۹,INVALID,۹۳۴۹۹,INVALID,SAME
+23008501_v19_p1.jpg,35x9,۸۷ص۶۳۴,INVALID,۸۷ص۲۶۴۰,INVALID,SAME
+23008501_v1_p1.jpg,41x11,۱۸س۴۱۴۴,INVALID,۱۸س۴۱۴۴,INVALID,SAME
+23008501_v21_p1.jpg,38x10,۴۴ل۵۴,INVALID,۴۴ل۱۲۴,INVALID,SAME
+23008501_v22_p1.jpg,39x11,۶۵ل۵۹۸۹۹,VALID,۵ن۵۴۸۹۸,INVALID,REGRESSED
+23008501_v26_p1.jpg,22x9,۹۴,INVALID,۹و۴,INVALID,SAME
+23008501_v2_p1.jpg,55x17,۳۳ن۵۵۶۵۰,VALID,۳۳ق۵۵۶۵۰,VALID,SAME
+23008501_v3_p1.jpg,48x13,۴۵ب۷۵۳۲۴,VALID,۴۵ب۷۵۲۲۴,VALID,SAME
+23008501_v4_p1.jpg,12x14,,INVALID,۴,INVALID,SAME
+23008501_v5_p1.jpg,66x22,۱۴د۴۷۴۹۹,VALID,۱۴د۴۷۴۹۹,VALID,SAME
+23008501_v6_p1.jpg,51x15,۸۷ع۹۵۹۵۵,VALID,۸۷ج۹۵۹۵۵۹,VALID,SAME
+23008501_v7_p1.jpg,42x11,۶۳۹۴۴۱۹۱,INVALID,۶۳۵۴۴۱۹۱,INVALID,SAME
+23008501_v8_p1.jpg,58x16,۶۱ت۴۱۹۱۱,VALID,۶۱ت۴۱۹۱۱,VALID,SAME

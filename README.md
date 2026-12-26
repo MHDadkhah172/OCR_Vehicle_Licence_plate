@@ -93,14 +93,16 @@ Output Image (Annotated) + SQLite Database + Debug CSV Report
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/MHDadkhah172/OCR_Vehicle_Licence_plate.git
+cd OCR_Vehicle_Licence_plate
 ```
 
 ### 2. Install Dependencies
 
+Install the required packages using `requirements.txt`:
+
 ```bash
-pip install ultralytics onnxruntime huggingface_hub opencv-python pillow arabic-reshaper python-bidi pandas matplotlib
+pip install -r requirements.txt
 ```
 
 ### 3. Run the Pipeline

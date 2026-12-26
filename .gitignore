@@ -5,3 +5,5 @@ models/*.pt
 models/plate_ocr/model.pt
 
 .idea/
+models/*.pt
+models/*.onnx
